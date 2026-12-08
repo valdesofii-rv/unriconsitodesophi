@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catálogo | Un Rinconsito de Soph</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header>
+<a class="marca" href="index.html">Un Rinconsito de Soph</a>
+<nav>
+<a href="index.html">Inicio</a>
+<a href="nosotros.html">Nosotros</a>
+<a href="catalogo.html" class="activo">Catálogo</a>
+<a href="pedidos.html">Pedidos</a>
+<a href="contacto.html">Contacto</a>
+<a href="carrito.html">🛒 Mi carrito (<span id="contador-carrito">0</span>)</a>
+</nav>
+</header>
+
+<main>
+<p class="etiqueta">NUESTRA COLECCIÓN</p>
+<h1>Catálogo</h1>
+<p>Elige tus prendas favoritas y agrégalas al carrito.</p>
+
+<div class="catalogo">
+
+<article>
+<img loading="lazy" src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=900&q=85" alt="Pantalón de mezclilla">
+<h3>Pantalón de mezclilla</h3>
+<p>Una opción para combinar con tu estilo personal.</p>
+<p class="precio">$350 MXN</p>
+<select class="talla">
+<option value="">Selecciona tu talla</option>
+<option>CH</option><option>M</option><option>G</option>
+</select>
+<button class="boton agregar-carrito" data-id="1" data-nombre="Pantalón de mezclilla" data-precio="350">Agregar al carrito</button>
+</article>
+
+<article>
+<img loading="lazy" src="https://images.unsplash.com/photo-1543076447-215ad9ba6923?auto=format&fit=crop&w=900&q=85" alt="Colección denim">
+<h3>Colección denim</h3>
+<p>Una opción para combinar con tu estilo personal.</p>
+<p class="precio">$380 MXN</p>
+<select class="talla"><option value="">Selecciona tu talla</option><option>CH</option><option>M</option><option>G</option></select>
+<button class="boton agregar-carrito" data-id="2" data-nombre="Colección denim" data-precio="380">Agregar al carrito</button>
+</article>
+
+<article>
+<img loading="lazy" src="https://images.unsplash.com/photo-1598554747436-c9293d6a588f?auto=format&fit=crop&w=900&q=85" alt="Pantalón casual">
+<h3>Pantalón casual</h3>
+<p>Una opción para combinar con tu estilo personal.</p>
+<p class="precio">$320 MXN</p>
+<select class="talla"><option value="">Selecciona tu talla</option><option>CH</option><option>M</option><option>G</option></select>
+<button class="boton agregar-carrito" data-id="3" data-nombre="Pantalón casual" data-precio="320">Agregar al carrito</button>
+</article>
+
+<article>
+<img loading="lazy" src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=900&q=85" alt="Camisa clásica">
+<h3>Camisa clásica</h3>
+<p>Una opción para combinar con tu estilo personal.</p>
+<p class="precio">$250 MXN</p>
+<select class="talla"><option value="">Selecciona tu talla</option><option>CH</option><option>M</option><option>G</option></select>
+<button class="boton agregar-carrito" data-id="4" data-nombre="Camisa clásica" data-precio="250">Agregar al carrito</button>
+</article>
+
+<article>
+<img loading="lazy" src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85" alt="Playera básica">
+<h3>Playera básica</h3>
+<p>Una opción para combinar con tu estilo personal.</p>
+<p class="precio">$180 MXN</p>
+<select class="talla"><option value="">Selecciona tu talla</option><option>CH</option><option>M</option><option>G</option></select>
+<button class="boton agregar-carrito" data-id="5" data-nombre="Playera básica" data-precio="180">Agregar al carrito</button>
+</article>
+
+<article>
+<img loading="lazy" src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=900&q=85" alt="Suéter casual">
+<h3>Suéter casual</h3>
+<p>Una opción para combinar con tu estilo personal.</p>
+<p class="precio">$320 MXN</p>
+<select class="talla"><option value="">Selecciona tu talla</option><option>CH</option><option>M</option><option>G</option></select>
+<button class="boton agregar-carrito" data-id="6" data-nombre="Suéter casual" data-precio="320">Agregar al carrito</button>
+</article>
+
+<article>
+<img loading="lazy" src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&q=85" alt="Vestido elegante">
+<h3>Vestido elegante</h3>
+<p>Una opción para combinar con tu estilo personal.</p>
+<p class="precio">$450 MXN</p>
+<select class="talla"><option value="">Selecciona tu talla</option><option>CH</option><option>M</option><option>G</option></select>
+<button class="boton agregar-carrito" data-id="7" data-nombre="Vestido elegante" data-precio="450">Agregar al carrito</button>
+</article>
+
+<article>
+<img loading="lazy" src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&q=85" alt="Vestido casual">
+<h3>Vestido casual</h3>
+<p>Una opción para combinar con tu estilo personal.</p>
+<p class="precio">$390 MXN</p>
+<select class="talla"><option value="">Selecciona tu talla</option><option>CH</option><option>M</option><option>G</option></select>
+<button class="boton agregar-carrito" data-id="8" data-nombre="Vestido casual" data-precio="390">Agregar al carrito</button>
+</article>
+
+<article>
+<img loading="lazy" src="https://images.unsplash.com/photo-1548126032-079a0fb0099d?auto=format&fit=crop&w=900&q=85" alt="Chaqueta moderna">
+<h3>Chaqueta moderna</h3>
+<p>Una opción para combinar con tu estilo personal.</p>
+<p class="precio">$480 MXN</p>
+<select class="talla"><option value="">Selecciona tu talla</option><option>CH</option><option>M</option><option>G</option></select>
+<button class="boton agregar-carrito" data-id="9" data-nombre="Chaqueta moderna" data-precio="480">Agregar al carrito</button>
+</article>
+
+<article>
+<img loading="lazy" src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85" alt="Sudadera">
+<h3>Sudadera</h3>
+<p>Una opción para combinar con tu estilo personal.</p>
+<p class="precio">$350 MXN</p>
+<select class="talla"><option value="">Selecciona tu talla</option><option>CH</option><option>M</option><option>G</option></select>
+<button class="boton agregar-carrito" data-id="10" data-nombre="Sudadera" data-precio="350">Agregar al carrito</button>
+</article>
+
+<article>
+<img loading="lazy" src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=85" alt="Conjunto moderno">
+<h3>Conjunto moderno</h3>
+<p>Una opción para combinar con tu estilo personal.</p>
+<p class="precio">$550 MXN</p>
+<select class="talla"><option value="">Selecciona tu talla</option><option>CH</option><option>M</option><option>G</option></select>
+<button class="boton agregar-carrito" data-id="11" data-nombre="Conjunto moderno" data-precio="550">Agregar al carrito</button>
+</article>
+
+<article>
+<img loading="lazy" src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85" alt="Colección de temporada">
+<h3>Colección de temporada</h3>
+<p>Una opción para combinar con tu estilo personal.</p>
+<p class="precio">$200 MXN</p>
+<select class="talla"><option value="">Selecciona tu talla</option><option>CH</option><option>M</option><option>G</option></select>
+<button class="boton agregar-carrito" data-id="12" data-nombre="Colección de temporada" data-precio="200">Agregar al carrito</button>
+</article>
+
+</div>
+</main>
+
+<footer>© 2026 Un Rinconsito de Soph · Proyecto académico</footer>
+
+<script src="carrito.js"></script>
+</body>
+</html>
+
